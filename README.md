@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Gobinda Das</h1>
-<h3 align="center">Aspiring Software Developer | Backend & DevOps Enthusiast | Kolkata, India 🇮🇳</h3>
+<h3 align="center"> M.tech (AI and DATA SCIENCE) FROM JADAVPUR UNIVERSITY | AI  & ML Enthusiast | Kolkata, India 🇮🇳</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Gobindo07&label=Profile%20views&color=0e75b6&style=flat" alt="gobinda07" />
@@ -11,7 +11,7 @@
 - 🔭 Working on: **[REAL ESTATE ANALYZER](https://github.com/Gobindo07/REAL_ESTATE-)**
 - 🌱 Learning: **Cloud Computing, DevOps**
 - 👯 Open to collaborate on: **Real-world backend projects**
-- 💬 Ask me about: **Python, Flask, SQL, Git**
+- 💬 Ask me about: **Python, Flask, SQL, Git,AI, ML**
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/gobinda-das-677bb4257/)
 - ⚡ Fun fact: *"I think I’m funny, but my code throws exceptions when I try to joke with it 😄"*
 
